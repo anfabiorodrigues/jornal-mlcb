@@ -1,0 +1,8 @@
+{
+  "title": "Movimento Luta de Classes",
+  "tagline": "Edições mensais para ler e baixar.",
+  "issues": [
+    { "title": "Novembro 2026", "date": "2026-11", "file": "pdfs/mlc_nov_2026.pdf", "summary": "Movimento Luta de Classes - Blá blá Blá.", "cover": "covers/mlc_nov_2026.png" },
+    { "title": "Outubro 2026", "date": "2026-10", "file": "pdfs/mlc_out_2026.pdf", "summary": "Movimento Luta de Classes - Iada Iada Iada.", "cover": "covers/mlc_out_2026.png" }
+  ]
+}
