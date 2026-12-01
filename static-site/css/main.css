@@ -72,8 +72,7 @@ header p {
 /* ============================================================
    Cover
    ============================================================ */
-.cover {
-  aspect-ratio: 3 / 4;
+.cover {  
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 4px;
