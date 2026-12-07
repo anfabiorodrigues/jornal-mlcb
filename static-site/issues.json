@@ -1,8 +1,8 @@
 {
-  "title": "Movimento Luta de Classes",
+  "title": "Movimento Luta de Classes Banćaria",
   "tagline": "Edições mensais para ler e baixar.",
   "issues": [
-    { "title": "Novembro 2026", "date": "2026-11", "file": "pdfs/mlc_nov_2026.pdf", "summary": "Movimento Luta de Classes - Blá blá Blá.", "cover": "covers/mlc_nov_2026.png" },
-    { "title": "Outubro 2026", "date": "2026-10", "file": "pdfs/mlc_out_2026.pdf", "summary": "Movimento Luta de Classes - Iada Iada Iada.", "cover": "covers/mlc_out_2026.png" }
+    { "title": "Dezembro 2026", "date": "2026-12", "file": "pdfs/mlc_dez_2026.pdf", "summary": "Movimento Luta de Classes Banćaria - Demissões no Banco Inter ∙ Ataques à saúde dos bancários: CASSI, Saúde Caixa e BDMG ∙ Tecnologia e inteligência artificial usadas como justificativa para cortes.", "cover": "covers/mlc_dez_2026.png" },    
+    { "title": "Novembro 2026", "date": "2026-11", "file": "pdfs/mlc_nov_2026.pdf", "summary": "Movimento Luta de Classes Banćaria - CASSI ∙ Soberania Digital ∙ BDMG Cultural.", "cover": "covers/mlc_nov_2026.png" }
   ]
 }
